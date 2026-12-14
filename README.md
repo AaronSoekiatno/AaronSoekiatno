@@ -10,7 +10,7 @@ https://www.linkedin.com/in/aaron-soek/
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 About me
 
 - **Interests:** Full-stack development, AI systems, Cloud infra, and mobile game design
 - **Currently building:** Coming soon...
@@ -20,6 +20,7 @@ https://www.linkedin.com/in/aaron-soek/
 - Internal tools and infrastructure—built to help the venture capital firm cut costs
 - Matching engine for ~8k engineers and tech startups
 - Growth loop for Knotd
+- See more on pinned repos
 
 ## 🌙 After hours
 
