@@ -2,7 +2,7 @@
 
 ## Hi there 👋
 
-**🎓 Computer Science @ UCSD | 🪪 Prev @ East Ventures | 📍 Riverside / San Diego**
+**🎓 Computer Science @ UCSD | 🏢 Prev @ East Ventures | 📍 Riverside / San Diego**
 
 https://www.linkedin.com/in/aaron-soek/
 
@@ -17,7 +17,7 @@ https://www.linkedin.com/in/aaron-soek/
 
 ## 📂 Archived work
 
-- Internal tools and infrastructure—built to help the venture capital firm cut costs
+- Internal tools and infrastructure—built to help a venture capital firm cut costs
 - Matching engine for ~8k engineers and tech startups
 - Growth loop for Knotd
 - See more on pinned repos
